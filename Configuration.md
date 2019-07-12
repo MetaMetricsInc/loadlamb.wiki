@@ -8,6 +8,7 @@ repo: example # The repo of the site you're testing
 user_num: 50 # The number of users to simulate
 user_batch_size: 10 # The number of users we create at a time. Value should be from 1-10
 user_batch_sleep: 5 # The number of seconds that LoadLamb should sleep between user groups
+timeout: 300 # The timeout for a single request
 users: # For all of the login Request classes
   - username: your_user
     password: your_password
