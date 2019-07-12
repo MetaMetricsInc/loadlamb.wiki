@@ -6,5 +6,5 @@ A load testing utility built to run on AWS using Lambda, API Gateway, S3, IAM, a
 * [Installation](../Installation)
 * [CLI](../CLI)
 * [Configuration](../Configuration)
-* [Request Classes](../Request Classes)
-* [Response Classes](../Response Classes)
+* [Request Classes](../Request-Classes)
+* [Response Classes](../Response-Classes)
